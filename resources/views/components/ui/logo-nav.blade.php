@@ -12,7 +12,7 @@
         {{-- Sub-judul --}}
         <span class="text-xs text-white">
             MEDPEM-DIGITAL ||
-            <span class="text-xs text-orange-300">by Raumath Alfajr</span>
+            <span class="text-xs text-orange-300">by Muhgalihhh</span>
         </span>
     </div>
 </div>

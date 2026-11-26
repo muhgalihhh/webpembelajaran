@@ -42,7 +42,7 @@
         </main>
     </div>
     <footer class="w-full py-4 mx-auto text-xs font-bold text-center text-white bg-[#4A90E2] rounded-t-lg mt-auto">
-        &copy; 2025 MEDPEM-DIGITAL BY RAUMAT ALFAJR
+        &copy; 2025 MEDPEM-DIGITAL BY MUHGALIHHH
     </footer>
 
     @livewireScripts
